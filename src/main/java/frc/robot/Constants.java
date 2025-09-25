@@ -64,6 +64,11 @@ public final class Constants {
     public static final boolean kGyroReversed = false;
   }
 
+  public static final class IntakeSetpoints {
+    public static final double kIn = 1;
+    public static final double kOut = -1;
+  }
+
   public static final class ModuleConstants {
     // The MAXSwerve module can be configured with one of three pinion gears: 12T,
     // 13T, or 14T. This changes the drive speed of the module (a pinion gear with
